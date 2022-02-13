@@ -9,6 +9,8 @@ Welcome to the encora-contact-list wiki!
 
 3) User can also able to edit the previous contact by clicking on the pencil icon:-
 ![edit-contact](https://user-images.githubusercontent.com/18434699/153742026-210ea406-a343-494e-a95e-c6e44c4cf9c4.png)
+![update-new-contact](https://user-images.githubusercontent.com/18434699/153742392-f31938a0-f503-453a-948b-c99f253a513c.png)
+
 
 4) User can also able to delete any unwanted contact by clicking on delete icon:-
 ![confirm-delete-contact](https://user-images.githubusercontent.com/18434699/153742244-54a890af-f62f-43b5-af95-a01097e24011.png)
